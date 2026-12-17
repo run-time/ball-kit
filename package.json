@@ -1,0 +1,23 @@
+{
+  "name": "@run-time/ball-kit",
+  "version": "0.1.0",
+  "description": "Local WebSocket bridge and zero-dependency game engine for Ball 2",
+  "type": "module",
+  "bin": {
+    "ball-kit": "./bin/cli.js"
+  },
+  "files": [
+    "bin/"
+  ],
+  "scripts": {
+    "start": "node ./bin/cli.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": ["ball2", "websocket", "game-maker", "web-components"],
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

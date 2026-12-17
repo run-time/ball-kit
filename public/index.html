@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>@run-time/ball-kit</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>ball-kit</h1>
+    <div class="status-group">
+      <span id="bridge-pill" class="pill offline">Bridge: Offline</span>
+      <span id="phone-pill" class="pill offline">Ball 2: Waiting</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <ball-hud id="hud"></ball-hud>
+
+    <section class="card">
+      <h2>Simulate Packet (No Ball Needed)</h2>
+      <div class="sim-controls">
+        <button data-sim='{"event":"toss","spins":2,"airTime":0.85}'>Light Toss (2 spins)</button>
+        <button data-sim='{"event":"toss","spins":5,"airTime":1.45}'>High Toss (5 spins)</button>
+        <button data-sim='{"event":"toss","spins":9,"airTime":2.30}'>Over-Orbit Bust (9 spins)</button>
+        <button data-sim='{"event":"tap","side":"top"}'>Tap / Bank Score</button>
+      </div>
+      <pre id="stream-log" class="log">Waiting for packets on ws://localhost:8081...</pre>
+    </section>
+  </main>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
